@@ -1,0 +1,59 @@
+name: tcc_medidor_energia
+description: Desenvolvimento de um Sistema Baseado em Reconhecimento de Imagem para Verificação de Padrões de Medidores de Energia.
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  url_launcher: ^6.2.2
+
+  #Dependências de Interface e Funcionalidade 
+  cupertino_icons: ^1.0.2
+
+  #Dependências de Câmera e Permissões 
+  camera: ^0.10.5+9 
+  permission_handler: ^11.3.1 
+  path_provider: ^2.1.2 
+  
+  #Dependências de IA (YOLO/TFLite)
+  #Pacote para rodar modelos TensorFlow Lite (TFLite)
+  #tflite_flutter_helper: ^0.0.7
+  #Pacote para manipulação de imagem (para o pré-processamento do YOLO)
+  #image: ^4.1.7 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+  flutter_native_splash: ^2.3.13
+  flutter_launcher_icons: ^0.13.1
+#Configuração de Assets
+flutter:
+  uses-material-design: true
+
+  #HABILITAÇÃO DAS PASTAS DE RECURSOS 
+  assets:
+    - assets/ml/   #Caminho para o arquivo TFLite (.tflite) e labels
+    - assets/img/  #Caminho para imagens de referência 
+
+
+flutter_native_splash:
+  color: "#FFFFFF" 
+  image: assets/img/hawklogo.png 
+  android_12:
+    image: assets/img/hawklogo.png
+    color: "#FFFFFF"
+    
+  android_gravity: center
+  ios_content_mode: center
+
+flutter_launcher_icons:
+  image_path: "assets/img/hawklogo.png"
+  android: true
+  ios: true

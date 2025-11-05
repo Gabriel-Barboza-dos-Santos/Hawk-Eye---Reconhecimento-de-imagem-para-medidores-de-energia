@@ -1,7 +1,7 @@
 # tcc_medidor_energia
 
 
-🚀 tcc_medidor_energia
+tcc_medidor_energia
 Sistema Inteligente de Verificação de Medidores de Energia.
 Este projeto é um Trabalho de Conclusão de Curso (TCC) focado no desenvolvimento de um sistema móvel de Reconhecimento de Imagem para inspecionar a conformidade de instalações de medidores de energia elétrica com as normas ABNT.
 

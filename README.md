@@ -10,8 +10,6 @@ O sistema transforma o celular em uma ferramenta inteligente capaz de detectar c
 Tecnologias Chave:
 Plataforma: Flutter/Dart (Desenvolvimento Cross-platform para Android/iOS).
 
-Inteligência Artificial (Core):
-
 YOLOv8: Utilizado para Detecção de Objetos (identificação de dígitos, disjuntores, aterramento, etc.).
 
 TensorFlow Lite (TFLite): Otimiza a execução do modelo YOLO para inferência direto no dispositivo móvel (on-device).
